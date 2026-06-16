@@ -1,0 +1,16 @@
+.greennode.json
+__pycache__/
+*.py[cod]
+.env
+.agentbase/
+.agentbase-state.json
+*.credentials.json
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+secret.tmp
+# Local avatar scripts (contain large base64 data)
+avatars.ps1
+thantai_avatar.ps1
